@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Slop Detector</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🧪 AI Slop Detector</h1>
+      <p class="subtitle">Paste text or a URL to check if content is AI-generated "slop" or human-written.</p>
+    </header>
+
+    <div class="card">
+      <div class="tabs">
+        <button class="tab-btn active" data-type="text">Paste Text</button>
+        <button class="tab-btn" data-type="url">Analyze URL</button>
+      </div>
+
+      <textarea id="inputContent" rows="8" placeholder="Paste an article, blog post, or any text here..."></textarea>
+
+      <button id="analyzeBtn">Analyze</button>
+
+      <div id="loading" class="hidden">🔎 Analyzing content...</div>
+      <div id="errorBox" class="error hidden"></div>
+    </div>
+
+    <div id="results" class="card hidden">
+      <div id="verdictBanner" class="verdict"></div>
+
+      <div class="result-grid">
+        <div class="result-box">
+          <h3>Hugging Face Model</h3>
+          <p><strong>Label:</strong> <span id="hfLabel"></span></p>
+          <p><strong>AI Probability:</strong> <span id="hfProb"></span></p>
+        </div>
+        <div class="result-box">
+          <h3>OpenAI Reasoning Check</h3>
+          <p><strong>Label:</strong> <span id="oaLabel"></span></p>
+          <p><strong>Reasoning:</strong> <span id="oaReason"></span></p>
+        </div>
+      </div>
+
+      <p class="word-count" id="wordCount"></p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
