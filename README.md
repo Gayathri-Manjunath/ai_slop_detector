@@ -1,3 +1,4 @@
+
 # 🧪 AI Slop Detector
 
 A Flask web app that analyzes text — or scrapes it directly from a URL — and predicts whether the content was **AI-generated ("slop")** or **human-written**, using a Hugging Face transformer model combined with a secondary reasoning check from the OpenAI API.
@@ -40,7 +41,6 @@ With the flood of low-effort AI-generated content online, **AI Slop Detector** g
 
 ## 📂 Project Structure
 
-```
 ai_slop_detector/
 │
 ├── app.py                     # Flask app & routes
@@ -172,3 +172,4 @@ This project is licensed under the MIT License.
 
 **Your Name**
 GitHub: [@your-username](https://github.com/your-username)
+
