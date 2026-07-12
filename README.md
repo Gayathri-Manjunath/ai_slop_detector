@@ -171,5 +171,5 @@ This project is licensed under the MIT License.
 ## 👤 Author
 
 **Your Name**
-GitHub: [@your-username](https://github.com/your-username)
+GitHub: [@your-username](https://github.com/Gayathri-Manjunath)
 
